@@ -482,3 +482,43 @@ figure.fig:has(.aqi) { padding: 32px 28px 20px; }
 .xb-back i:nth-child(3){background:#2A2A2A;transform:rotate(5deg) translateX(10px)}
 .xb-front{position:absolute;left:0;right:0;bottom:0;height:88px;border-radius:14px;background:var(--bg);box-shadow:0 6px 16px rgba(0,0,0,.12);display:grid;place-items:end center;padding-bottom:8px;font-size:11px;letter-spacing:.2em;color:var(--muted);font-weight:500}
 @media(max-width:620px){.xb-grid{grid-template-columns:repeat(2,1fr)}.xb-folder{display:none}.xb-board{padding:20px 14px}}
+
+/* Hero board */
+.dot-hero.has-board{height:auto!important;min-height:720px}
+.hero-board{--surface:#1b1b1b;--line:#2a2a2a;--bg:#242424;--muted:#9d9d9d;--accent:#fd9ce0;--accent-soft:#3A1530;position:absolute;right:max(24px,calc((100% - 1200px)/2));top:50%;transform:translateY(-50%);width:min(600px,48vw);z-index:1;color:#EAEAEA}
+.hero-board .label{color:#9d9d9d}
+.hero-board h2{font-size:18px;font-weight:600;margin:4px 0;color:#fff;letter-spacing:-.02em}
+.hero-board .xb-sub{font-size:13px;margin-bottom:14px}
+.hero-board .xb-board{padding:18px}
+.hero-board .xb-grid{gap:18px 14px}
+.hero-board .xb-pin{padding:6px 6px 9px;border-radius:11px}
+.hero-board .xb-pin h3{font-size:12px;margin:8px 3px 1px}
+.hero-board .xb-pin p{font-size:10.5px;margin:0 3px;line-height:1.35}
+.hero-board .xb-tag{font-size:9px;padding:0 6px}
+.hero-board .xb-folder{transform:scale(.7);transform-origin:bottom center}
+.dot-hero.butterfly-band{height:60vh!important;min-height:380px}
+@media(max-width:1000px){.dot-hero.has-board{min-height:0}.hero-board{position:relative;right:auto;top:auto;transform:none;width:auto;margin:36px 16px 0}}
+
+/* Board + butterfly row */
+.dot-hero.hero-solo{height:auto!important;min-height:0!important;padding-bottom:32px}
+.xb-row{padding:8px 0 56px}
+.xb-row-in{max-width:1200px;margin:0 auto;padding:0 24px;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:24px;align-items:stretch}
+.xb-left h2{font-size:20px;font-weight:600;margin:4px 0}
+.xb-left .xb-board{padding:20px}
+.xb-left .xb-grid{gap:20px 14px}
+.xb-left .xb-pin{padding:6px 6px 9px}
+.xb-left .xb-pin h3{font-size:12.5px;margin:8px 3px 1px}
+.xb-left .xb-pin p{font-size:11px;margin:0 3px;line-height:1.4}
+.xb-left .xb-folder{transform:scale(.7);transform-origin:bottom center}
+.dot-hero.xb-fly{height:auto!important;min-height:420px;border-radius:28px;overflow:hidden;position:relative;background:#121212}
+@media(max-width:900px){.xb-row-in{grid-template-columns:1fr}.dot-hero.xb-fly{min-height:300px}}
+.fly-text{align-self:center}
+.fly-text p{font-size:18px;line-height:1.75;color:var(--muted);max-width:none;margin:0}
+.xb-row{padding-top:0}
+.xb-row-in{align-items:start}
+.fly-text{align-self:start}
+.dot-hero.xb-fly{min-height:320px}
+.dot-hero.xb-fly{min-height:400px}
+/* Butterfly panel: crop the empty top, 140% */
+.dot-hero.xb-fly{height:184px!important;min-height:0!important;overflow:hidden;position:relative}
+.dot-hero.xb-fly #dots{position:absolute!important;top:auto!important;left:auto!important;right:0!important;bottom:0!important;width:140%!important;max-width:none!important;height:560px!important}

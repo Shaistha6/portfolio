@@ -57,7 +57,7 @@
     var mobile = r.width < 760, gutter = Math.max(24, (r.width - 1200) / 2), used = D.r * 0.84;
     if (mobile) { cell = Math.min(r.width * 1.1 / N, r.height * 0.5 / used); ox = r.width - N * cell + cell * N * 0.07; oy = r.height - D.r * cell + cell * N * 0.03; }
     else {
-      cell = Math.min(r.height * 0.86 / used, r.width * 0.62 / N);
+      cell = Math.min(r.height * 0.86 / used, r.width * (r.width < 1100 ? 0.92 : 0.62) / N);
       ox = r.width - N * cell - gutter + cell * N * 0.1;
       oy = Math.min(r.height * 0.6 - N * 0.75 * cell, r.height - D.r * cell + cell * N * 0.03);
     }

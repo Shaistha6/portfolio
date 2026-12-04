@@ -10,6 +10,7 @@
 <script src="cursor.js"></script>
 <script src="hero-data.js" defer></script>
 <script src="hero.js" defer></script>
+<link rel="icon" type="image/png" href="img/favicon.png"><link rel="apple-touch-icon" href="img/favicon.png">
 </head>
 <body>
 
@@ -29,8 +30,14 @@
 </header>
 
 <main>
-  <section class="dot-hero" aria-label="Introduction">
-    <canvas id="dots" aria-hidden="true"></canvas>
+  <section class="dot-hero has-board" aria-label="Introduction">
+    
+    <div class="hero-board" id="experiments">
+      <span class="label">Experiments</span>
+      <h2>On the way to becoming a design engineer</h2>
+      <p class="xb-sub">Practice work from my Claude artifacts challenge in the Design Engineer class. Not client projects. Ongoing.</p>
+      <div class="xb-board"><div class="xb-slots"></div><div class="xb-grid"><a class="xb-pin r1" href="https://filmy-quest.vercel.app" target="_blank" rel="noopener"><img src="img/exp-1.jpg" alt="Filmy Quest screenshot" loading="lazy"><h3>Filmy Quest <span class="xb-tag">Live</span></h3><p>Platformer with Bollywood quotes.</p></a><a class="xb-pin r2" href="https://lantern-239.vercel.app" target="_blank" rel="noopener"><img src="img/exp-2.jpg" alt="LANTERN-239 screenshot" loading="lazy"><h3>LANTERN-239 <span class="xb-tag">Live</span></h3><p>Cinematic landing page, a tribute to MH370.</p></a><a class="xb-pin r3" href="https://orbit-stocks.vercel.app" target="_blank" rel="noopener"><img src="img/exp-3.jpg" alt="ORBIT screenshot" loading="lazy"><h3>ORBIT <span class="xb-tag">Live</span></h3><p>AI stock dashboard.</p></a><a class="xb-pin r4" href="https://lost-404.vercel.app" target="_blank" rel="noopener"><img src="img/exp-4.jpg" alt="LOST screenshot" loading="lazy"><h3>LOST <span class="xb-tag">Live</span></h3><p>Interactive 404 page on a paper-map world.</p></a><a class="xb-pin r5" href="https://pip-chat.vercel.app" target="_blank" rel="noopener"><img src="img/exp-5.jpg" alt="Pip screenshot" loading="lazy"><h3>Pip <span class="xb-tag">Live</span></h3><p>AI chat with a character.</p></a><div class="xb-folder" aria-hidden="true"><div class="xb-back"><i></i><i></i><i></i></div><div class="xb-front">AI</div></div></div></div>
+    </div>
     <div class="hero-copy">
       <img class="avatar" src="img/shaistha.jpg" alt="Shaistha Shaik" width="112" height="112">
       <h1>Shaistha Shaik</h1>
@@ -45,10 +52,14 @@
   </section>
 
   <div class="wrap intro-wrap">
-    <p class="intro">I design enterprise, mobile and SaaS products: an ERP across 20+ apps, an employee app for HR, sales and site work, a two-sided parcel delivery service, and a face-recognition clock-in across kiosk, phone and admin. Then I build the systems that keep them consistent: Figma variables, semantic tokens, Vue components and production CSS, shipped through the team's Git workflow with Claude Code. Based in Abu Dhabi.</p>
-  </div>
+</div>
 
-  <section id="work">
+<section class="xb-row" aria-label="Intro"><div class="xb-row-in">
+    <div class="fly-text"><p class="intro">I design enterprise, mobile and SaaS products: an ERP across 20+ apps, an employee app for HR, sales and site work, a two-sided parcel delivery service, and a face-recognition clock-in across kiosk, phone and admin. Then I build the systems that keep them consistent: Figma variables, semantic tokens, Vue components and production CSS, shipped through the team's Git workflow with Claude Code. Based in Abu Dhabi.</p></div>
+    <div class="dot-hero xb-fly" aria-hidden="true"><canvas id="dots" aria-hidden="true"></canvas></div>
+  </div></section>
+
+<section id="work">
     <div class="wrap">
       <h2>Work</h2>
       <div class="filters">
@@ -104,25 +115,6 @@
         <div class="item"><span class="num">01</span><div><h3>Figma</h3><p>Flows, prototypes and component libraries built on variables, so design decisions map straight to tokens.</p></div></div>
         <div class="item"><span class="num">02</span><div><h3>Design-to-code</h3><p>I ship my own design changes in Vue and CSS, so the system in production matches the system in Figma.</p></div></div>
         <div class="item"><span class="num">03</span><div><h3>Claude Code</h3><p>I use AI tools to build, audit and debug UI, from component rebrands to tracing why a stylesheet doesn't load.</p></div></div>
-      </div>
-    </div>
-  </section>
-
-    <section id="experiments">
-    <div class="wrap">
-      <span class="label">Experiments</span>
-      <h2>On the way to becoming a design engineer</h2>
-      <p class="xb-sub">Practice work from my Claude artifacts challenge in the Design Engineer class. Not client projects. Ongoing.</p>
-      <div class="xb-board">
-        <div class="xb-slots"></div>
-        <div class="xb-grid">
-      <a class="xb-pin r1" href="https://filmy-quest.vercel.app" target="_blank" rel="noopener"><img src="img/exp-1.jpg" alt="Filmy Quest screenshot" loading="lazy"><h3>Filmy Quest <span class="xb-tag">Live</span></h3><p>Platformer with Bollywood quotes.</p></a>
-      <a class="xb-pin r2" href="https://lantern-239.vercel.app" target="_blank" rel="noopener"><img src="img/exp-2.jpg" alt="LANTERN-239 screenshot" loading="lazy"><h3>LANTERN-239 <span class="xb-tag">Live</span></h3><p>Cinematic landing page, a tribute to MH370.</p></a>
-      <a class="xb-pin r3" href="https://orbit-stocks.vercel.app" target="_blank" rel="noopener"><img src="img/exp-3.jpg" alt="ORBIT screenshot" loading="lazy"><h3>ORBIT <span class="xb-tag">Live</span></h3><p>AI stock dashboard.</p></a>
-      <a class="xb-pin r4" href="https://lost-404.vercel.app" target="_blank" rel="noopener"><img src="img/exp-4.jpg" alt="LOST screenshot" loading="lazy"><h3>LOST <span class="xb-tag">Live</span></h3><p>Interactive 404 page on a paper-map world.</p></a>
-      <a class="xb-pin r5" href="https://pip-chat.vercel.app" target="_blank" rel="noopener"><img src="img/exp-5.jpg" alt="Pip screenshot" loading="lazy"><h3>Pip <span class="xb-tag">Live</span></h3><p>AI chat with a character.</p></a>
-          <div class="xb-folder" aria-hidden="true"><div class="xb-back"><i></i><i></i><i></i></div><div class="xb-front">AI</div></div>
-        </div>
       </div>
     </div>
   </section>
